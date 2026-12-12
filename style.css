@@ -4,7 +4,7 @@
 :root {
   --fondo: #f4efe8;
   --texto: #2f2a24;
-  --tierra: #8f7662;
+  --tierra: #8a6a4f;
   --suave: #eee7dd;
   --linea: #2f2a2426;
 }
@@ -34,7 +34,7 @@ nav a:hover::after { transform: scaleX(1); }
 .lang button[aria-pressed="true"] { opacity: 1; border-color: var(--tierra); }
 
 section { padding: 6rem 5vw; text-align: center; scroll-margin-top: 4rem; }
-.hero { min-height: calc(100vh - 4rem); display: flex; flex-direction: column; justify-content: center; align-items: center; color: #fff; background: linear-gradient(#2f221859, #2f221880), url("img/piel-1.jpg") center / cover, #5e4733; }
+.hero { min-height: calc(100vh - 4rem); display: flex; flex-direction: column; justify-content: center; align-items: center; color: #fff; background: linear-gradient(#2f221859, #2f221880), url("img/piel-1.jpg") center / cover, #b39578; }
 .hero h1 { animation: subir 1s both; }
 .hero p { margin-top: .5rem; font-size: .85rem; letter-spacing: .3em; text-transform: uppercase; animation: subir 1s .2s both; }
 .hero .boton { animation: subir 1s .4s both; }
