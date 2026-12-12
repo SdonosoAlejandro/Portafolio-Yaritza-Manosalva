@@ -1,3 +1,6 @@
+
+/* ========== VARIABLES DE COLOR =============*/
+
 :root {
   --fondo: #f4efe8;
   --texto: #2f2a24;
@@ -86,3 +89,15 @@ footer { padding: 2rem 5vw; text-align: center; font-size: .8rem; letter-spacing
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
+
+
+
+
+/* ============ ESTO LE DA EL FORMATO A LA SECCION "SOBRE MI" Y A LAS LISTAS DE ESTA SECCION */
+
+#sobre p, #sobre li { text-align: left; }
+#sobre p + p { margin-top: 1rem; }
+#sobre h3 { margin: 2.5rem 0 .8rem; text-align: left; font: 400 .8rem Inter, sans-serif; letter-spacing: .18em; text-transform: uppercase; color: var(--tierra); }
+#sobre ul { list-style: none; }
+#sobre li { display: flex; gap: 1rem; padding: .5rem 0; border-bottom: 1px solid var(--linea); font-size: .95rem; }
+#sobre li span:first-child { flex: none; width: 3rem; color: var(--tierra); }
