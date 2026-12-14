@@ -110,9 +110,9 @@ footer { padding: 2rem 5vw; text-align: center; font-size: .8rem; letter-spacing
 #sobre p, #sobre li { font-family: "Cormorant Garamond", serif; font-weight: 500; font-size: 1.2rem; line-height: 1.6; }
 #sobre h3 { font-family: "Cormorant Garamond", serif; font-size: 1.1rem; letter-spacing: .15em; }
 
-/*============ TAMA;O DE FOTO DE PORTADA ============*/
+/*============ TAMANO DE FOTO DE PORTADA EN VERTICAL ============*/
 
-
+/*
 @media (min-width: 701px) {
   .hero { background: linear-gradient(#2f221859, #2f221880) center / cover, url("img/portada.jpg") center / contain no-repeat, #b39578; }
-}
+}*/
