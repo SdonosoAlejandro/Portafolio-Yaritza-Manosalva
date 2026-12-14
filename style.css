@@ -33,8 +33,10 @@ nav a:hover::after { transform: scaleX(1); }
 .lang button:hover { opacity: 1; }
 .lang button[aria-pressed="true"] { opacity: 1; border-color: var(--tierra); }
 
+/* ============ SECCION DE FOTO DE PORTADA ============*/
+
 section { padding: 6rem 5vw; text-align: center; scroll-margin-top: 4rem; }
-.hero { min-height: calc(100vh - 4rem); display: flex; flex-direction: column; justify-content: center; align-items: center; color: #fff; background: linear-gradient(#2f221859, #2f221880), url("img/piel-1.jpg") center / cover, #b39578; }
+.hero { min-height: calc(100vh - 4rem); display: flex; flex-direction: column; justify-content: center; align-items: center; color: #fff; background: linear-gradient(#2f221859, #2f221880), url("img/portada.jpg") center / cover, #b39578; }
 .hero h1 { animation: subir 1s both; }
 .hero p { margin-top: .5rem; font-size: .85rem; letter-spacing: .3em; text-transform: uppercase; animation: subir 1s .2s both; }
 .hero .boton { animation: subir 1s .4s both; }
@@ -101,3 +103,9 @@ footer { padding: 2rem 5vw; text-align: center; font-size: .8rem; letter-spacing
 #sobre ul { list-style: none; }
 #sobre li { display: flex; gap: 1rem; padding: .5rem 0; border-bottom: 1px solid var(--linea); font-size: .95rem; }
 #sobre li span:first-child { flex: none; width: 3rem; color: var(--tierra); }
+
+
+/*============ Esta parte cambia el tipo de fuente de la seccion "sobre mi" ademas de "exhibiciones y trabajos ============"*/
+
+#sobre p, #sobre li { font-family: "Cormorant Garamond", serif; font-weight: 500; font-size: 1.2rem; line-height: 1.6; }
+#sobre h3 { font-family: "Cormorant Garamond", serif; font-size: 1.1rem; letter-spacing: .15em; }
