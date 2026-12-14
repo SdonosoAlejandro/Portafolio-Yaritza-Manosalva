@@ -1,4 +1,7 @@
-const cantidad = { piel: 8, floral: 8, eros: 7 };
+
+/* ============ AQUI CAMBIO CANTIDADES DE FOTOS POR SECCION ============*/ 
+
+const cantidad = { piel: 8, floral: 7, eros: 7 };
 const fotos = Object.entries(cantidad).flatMap(([serie, total]) =>
   Array.from({ length: total }, (_, i) => ({ src: `img/${serie}-${i + 1}.jpg`, serie }))
 );
